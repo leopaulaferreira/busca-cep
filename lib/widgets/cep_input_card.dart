@@ -31,12 +31,14 @@ class CepInputCard extends StatelessWidget {
   final bool busy;
   final String? error;
   final VoidCallback submit;
+  final ValueChanged<String> onChanged;
   const CepInputCard({
     super.key,
     required this.controller,
     required this.busy,
     required this.error,
     required this.submit,
+    required this.onChanged,
   });
   @override
   Widget build(BuildContext context) => Card(
@@ -52,6 +54,7 @@ class CepInputCard extends StatelessWidget {
           const SizedBox(height: 14),
           TextField(
             controller: controller,
+            onChanged: onChanged,
             enabled: !busy,
             inputFormatters: [CepMask()],
             keyboardType: TextInputType.number,

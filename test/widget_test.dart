@@ -15,6 +15,8 @@ void main() {
       await tester.pumpAndSettle();
       expect(find.text('Informe os 8 dígitos do CEP.'), findsOneWidget);
       await tester.enterText(find.byType(TextField), '01001000');
+      await tester.pumpAndSettle();
+      expect(find.text('Informe os 8 dígitos do CEP.'), findsNothing);
       expect(find.text('01001-000'), findsOneWidget);
       expect(tester.takeException(), isNull);
     },

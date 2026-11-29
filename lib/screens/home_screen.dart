@@ -99,6 +99,12 @@ class _HomeScreenState extends State<HomeScreen> {
                   busy: busy,
                   error: error,
                   submit: consultar,
+                  onChanged: (value) {
+                    if (error != null &&
+                        value.replaceAll('-', '').length == 8) {
+                      setState(() => error = null);
+                    }
+                  },
                 ),
                 const SizedBox(height: 16),
                 AnimatedSwitcher(
