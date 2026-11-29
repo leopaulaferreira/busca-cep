@@ -14,9 +14,22 @@ O objetivo da atividade é conectar uma interface móvel a um serviço REST, tra
 
 Capturas reais do CEP Fácil em execução no emulador Android `emulador_android`, com o APK release x86-64 e tela de 412 × 980 pixels. A consulta de `01001-000` retornou Praça da Sé, bairro Sé, São Paulo (SP). A terceira tela mostra a validação ao tocar em **Consultar CEP** com o campo vazio.
 
-| Início | Consulta concluída | Validação de entrada |
-|:---:|:---:|:---:|
-| ![Tela inicial com campo de busca](docs/screenshots/home.png) | ![Endereço da Praça da Sé retornado pelo ViaCEP](docs/screenshots/resultado.png) | ![Campo vazio com orientação para informar oito dígitos](docs/screenshots/validacao.png) |
+<table>
+  <thead>
+    <tr>
+      <th width="33%">Início</th>
+      <th width="33%">Consulta concluída</th>
+      <th width="33%">Validação de entrada</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center" valign="top"><img src="docs/screenshots/home.png" width="220" alt="Tela inicial com campo de busca"></td>
+      <td align="center" valign="top"><img src="docs/screenshots/resultado.png" width="220" alt="Endereço da Praça da Sé retornado pelo ViaCEP"></td>
+      <td align="center" valign="top"><img src="docs/screenshots/validacao.png" width="220" alt="Campo vazio com orientação para informar oito dígitos"></td>
+    </tr>
+  </tbody>
+</table>
 
 ## Experiência de consulta
 
