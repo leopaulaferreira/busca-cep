@@ -20,31 +20,37 @@ class EnderecoResultCard extends StatelessWidget {
               Expanded(
                 child: Text(
                   'Endereço encontrado',
-                  style: TextStyle(fontWeight: FontWeight.bold, fontSize: 20),
+                  style: TextStyle(
+                    fontWeight: FontWeight.w600,
+                    fontSize: 14,
+                    color: Color(0xff176746),
+                  ),
                 ),
               ),
             ],
           ),
-          for (final (icone, label, valor) in [
-            (Icons.markunread_mailbox_outlined, 'CEP', endereco.cep),
-            (Icons.signpost_outlined, 'Rua', endereco.logradouro),
-            (Icons.holiday_village_outlined, 'Bairro', endereco.bairro),
-            (Icons.location_city, 'Cidade', endereco.localidade),
-            (Icons.map_outlined, 'Estado', endereco.uf),
-          ])
-            ListTile(
-              contentPadding: EdgeInsets.zero,
-              dense: true,
-              leading: Icon(icone),
-              title: Text(label),
-              subtitle: Text(
-                valor.isEmpty ? 'Não informado' : valor,
-                style: const TextStyle(
-                  fontSize: 16,
-                  fontWeight: FontWeight.w600,
-                ),
-              ),
-            ),
+          const SizedBox(height: 14),
+          Text(
+            endereco.logradouro.isEmpty
+                ? endereco.localidade
+                : endereco.logradouro,
+            style: Theme.of(context).textTheme.headlineSmall
+                ?.copyWith(fontWeight: FontWeight.bold),
+          ),
+          const SizedBox(height: 4),
+          Text(
+            [
+              if (endereco.bairro.isNotEmpty) endereco.bairro,
+              if (endereco.logradouro.isNotEmpty)
+                '${endereco.localidade} – ${endereco.uf}'
+              else
+                endereco.uf,
+            ].join(' · '),
+            style: Theme.of(context).textTheme.bodyLarge,
+          ),
+          const SizedBox(height: 8),
+          Text('CEP ${endereco.cep}'),
+          const Divider(height: 28),
           OutlinedButton.icon(
             onPressed: () async {
               String feedback;

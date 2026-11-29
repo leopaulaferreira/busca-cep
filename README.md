@@ -35,7 +35,7 @@ Capturas reais do CEP Fácil em execução no emulador Android `emulador_android
 
 - O campo numérico aceita colagem com ou sem hífen e aplica a máscara durante a edição.
 - Ao consultar, o resultado anterior sai da tela, o botão indica carregamento e novas submissões ficam bloqueadas até a conclusão.
-- O cartão de resultado apresenta CEP, rua, bairro, cidade e UF. Para CEPs gerais de município, campos vazios aparecem como “Não informado”.
+- O cartão de resultado apresenta CEP, rua, bairro, cidade e UF. Para CEPs sem logradouro, o nome da cidade ocupa o título do cartão.
 - A ação de cópia reúne os dados disponíveis em uma única linha e confirma a operação na tela.
 - Falhas de conexão, demora na resposta, CEP inexistente e conteúdo inválido recebem mensagens em português.
 - O layout Material 3 usa rolagem vertical em telas pequenas e limita a largura de leitura em telas grandes.
