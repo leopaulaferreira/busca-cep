@@ -135,7 +135,7 @@ flutter test
 flutter build apk --debug
 ```
 
-Os testes usam flutter_test e MockClient para verificar conversão de dados, normalização, método e URL, CEP inválido ou inexistente, HTTP de erro e respostas malformadas. O teste de widget exercita validação e máscara em uma tela de 320 pixels lógicos. A suíte pode ser executada offline após instalar as dependências.
+Os testes usam flutter_test e MockClient para verificar conversão de dados, normalização, método e URL, CEP inválido ou inexistente, HTTP de erro e respostas malformadas. Os testes de widget verificam a máscara e a remoção da mensagem de validação ao completar o CEP em uma tela de 320 pixels lógicos. Também simulam duas consultas consecutivas para conferir a remoção do endereço anterior, o bloqueio do botão durante a espera e sua reativação após uma falha. A suíte pode ser executada offline após instalar as dependências.
 
 Para gerar capturas Android, abra cada estado da interface no emulador e execute `adb exec-out screencap -p > docs/screenshots/home.png`, trocando o nome por resultado.png ou validacao.png conforme a tela.
 
