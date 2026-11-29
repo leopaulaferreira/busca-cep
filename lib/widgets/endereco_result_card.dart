@@ -54,9 +54,10 @@ class EnderecoResultCard extends StatelessWidget {
               } on PlatformException {
                 feedback = 'Não foi possível copiar.';
               }
-              if (context.mounted)
+              if (context.mounted) {
                 ScaffoldMessenger.of(context)
                     .showSnackBar(SnackBar(content: Text(feedback)));
+              }
             },
             icon: const Icon(Icons.copy),
             label: const Text('Copiar endereço completo'),

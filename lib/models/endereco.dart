@@ -11,8 +11,9 @@ class Endereco {
   factory Endereco.fromJson(Map<String, dynamic> json) {
     String campo(String nome, {bool opcional = false}) {
       final valor = json[nome];
-      if (valor is String && (opcional || valor.trim().isNotEmpty))
+      if (valor is String && (opcional || valor.trim().isNotEmpty)) {
         return valor.trim();
+      }
       throw const FormatException();
     }
 
