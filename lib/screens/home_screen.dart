@@ -9,14 +9,15 @@ import '../widgets/endereco_result_card.dart';
 import '../theme/app_theme.dart';
 
 class HomeScreen extends StatefulWidget {
-  const HomeScreen({super.key});
+  const HomeScreen({super.key, this.createClient = http.Client.new});
+  final http.Client Function() createClient;
   @override
   State<HomeScreen> createState() => _HomeScreenState();
 }
 
 class _HomeScreenState extends State<HomeScreen> {
   final controller = TextEditingController();
-  final client = http.Client();
+  late final client = widget.createClient();
   late final repository = CepRepository(client);
   Endereco? endereco;
   bool busy = false;
