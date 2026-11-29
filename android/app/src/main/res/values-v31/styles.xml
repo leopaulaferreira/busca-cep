@@ -1,0 +1,6 @@
+<resources>
+    <style name="LaunchTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowSplashScreenBackground">@color/cep_background</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/cep_pin</item>
+    </style>
+</resources>
