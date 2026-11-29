@@ -12,7 +12,7 @@ O objetivo da atividade é conectar uma interface móvel a um serviço REST, tra
 
 ## Telas
 
-Capturas reais da aplicação Flutter Web em execução no Chrome. A consulta apresentada usa o CEP da Praça da Sé.
+Capturas reais do CEP Fácil em execução no emulador Android `emulador_android`, com o APK release x86-64 e tela de 412 × 980 pixels. A consulta de `01001-000` retornou Praça da Sé, bairro Sé, São Paulo (SP). A terceira tela mostra a validação ao tocar em **Consultar CEP** com o campo vazio.
 
 | Início | Consulta concluída | Validação de entrada |
 |:---:|:---:|:---:|
